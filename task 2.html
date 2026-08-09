@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Layout</title>
+    <style>
+        /* Basic styles for layout preview */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+        }
+
+        header, nav, aside, section, footer {
+            border: 2px solid #333;
+            padding: 20px;
+            margin-bottom: 10px;
+            background-color: #ffffff;
+        }
+
+        /* Container to align Aside and Section side-by-side */
+        .main-container {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        aside {
+            flex: 1; /* Takes up about 1/3 of the space */
+            margin-bottom: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+        }
+
+        section {
+            flex: 2; /* Takes up about 2/3 of the space */
+            margin-bottom: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+        }
+        .div{ width: 600px;
+        height: 500px;
+    border:500px ;}
+    </style>
+</head>
+<body>
+<div class="div">
+    <header>
+        <h2>Header</h2>
+    </header>
+
+    <nav>
+        <h2>Nav</h2>
+    </nav>
+
+    <div class="main-container">
+        <aside>
+            <h2>Aside</h2>
+        </aside>
+
+        <section>
+            <h2>Section</h2>
+        </section>
+    </div>
+
+    <footer>
+        <h2>Footer</h2>
+    </footer>
+</div>
+</body>
+</html>
